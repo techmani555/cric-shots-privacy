@@ -3,51 +3,214 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Cric Shots privacy policy. Learn how the Android game handles your scores, progress, advertising choices and sharing.">
-<title>Privacy policy – Cric Shots</title>
+<meta name="theme-color" content="#ff90e8">
+<meta name="description" content="How Cric Shots handles game progress, ads, sharing and your privacy choices.">
+<title>Privacy policy · Cric Shots</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#fff9f1;color:#161413;font:1.075rem/1.65 system-ui,sans-serif}
-header{background:#ff90e8;border-bottom:3px solid}
-.wrap,main{max-width:46rem;margin:auto;padding:2.5rem 1.4rem}
-.brand{display:inline-flex;gap:.6rem;align-items:center;background:#ffc900;font-weight:900;padding:.32rem .9rem;border:2px solid;border-radius:2rem}
-h1,h2{letter-spacing:-.045em;line-height:1.12}
-h1{font-size:clamp(2.5rem,9vw,4.9rem);margin:1.6rem 0 1rem}
-h2{font-size:1.6rem;margin:0 0 .8rem}
-p{margin:0}
-section+section{margin-top:2rem;padding-top:2rem;border-top:2px solid}
-section:last-child{border:2px solid;box-shadow:5px 5px;padding:1.3rem;background:#c7bfff}
-a{color:inherit;font-weight:650;text-underline-offset:.2rem;overflow-wrap:anywhere}
-a:hover,a:focus{background:#ffc900}
+:root {
+  --ink:#161413; --paper:#fff9f1; --pink:#ff90e8; --gold:#ffc900;
+  --lilac:#b9adff; --mint:#97ebba; --sky:#bde8ff;
+  --line:3px solid var(--ink);
+  color:var(--ink); background:var(--paper);
+  font:100%/1.6 system-ui, sans-serif;
+}
+* { box-sizing:border-box }
+body,h1,h2,p { margin:0 }
+a { color:inherit; font-weight:700; text-underline-offset:.2em; overflow-wrap:anywhere }
+a:hover, a:focus-visible { background:var(--gold) }
+a:focus-visible { outline:3px solid var(--ink); outline-offset:3px }
+::selection { background:var(--ink); color:white }
+header { background:var(--pink); border-bottom:var(--line) }
+.wrap { width:min(1080px,90%); margin:auto }
+.hero { display:flex; align-items:center; justify-content:space-between; padding:2rem 0 }
+.brand { display:flex; align-items:center; gap:.42em; font-weight:900; line-height:1; font-size:clamp(1.2rem,2.3vw,1.8rem); letter-spacing:-.03em }
+.brand svg { width:1.1em; height:1.1em; flex:none }
+.mascot { display:block; width:32%; max-width:336px; flex:none }
+h1 { font-size:clamp(2.4rem,7.5vw,5.6rem); font-weight:900; line-height:1; letter-spacing:-.032em; margin:.28em 0 .32em }
+.date { font-size:1rem; font-weight:600; line-height:1.4 }
+main { display:grid; grid-template-columns:17rem 1fr; gap:clamp(2rem,5vw,5rem); align-items:start; padding:3rem 0 4rem }
+nav { position:sticky; top:2rem }
+nav h2 { margin-bottom:1rem; font-size:1.45rem; letter-spacing:-.022em }
+nav a { display:flex; align-items:center; justify-content:space-between; padding:.76rem 1rem; margin-bottom:1rem; border:var(--line); background:var(--tone); text-decoration:none; box-shadow:4px 4px var(--ink); font-size:1.05rem }
+nav a::after { content:'➜'; font-size:1.3em; line-height:1 }
+nav a:hover,nav a:focus-visible { background:var(--tone); transform:translate(2px,2px); box-shadow:2px 2px var(--ink) }
+article { min-width:0 }
+section { scroll-margin-top:1.5rem; margin-bottom:2.2rem; border:var(--line); background:white; box-shadow:6px 6px var(--ink) }
+section:last-child { margin-bottom:0 }
+section h2 { display:flex; align-items:center; gap:.6em; padding:.75em 1em; border-bottom:var(--line); font-weight:750; font-size:clamp(1.3rem,2.3vw,1.75rem); letter-spacing:-.022em; line-height:1.15; background:var(--tone) }
+section h2 svg { width:1.25em; height:1.25em; flex:none; stroke:var(--ink); fill:var(--paper); stroke-width:2.4; stroke-linejoin:round; stroke-linecap:round }
+.copy { padding:1.45rem 1.8rem 1.65rem; font-size:1.075rem }
+p+p { margin-top:.8em }
+strong { font-weight:750 }
+.game { --tone:var(--gold) }
+.ads { --tone:var(--lilac) }
+.options { --tone:var(--mint) }
+.sharing { --tone:var(--sky) }
+.contact { --tone:var(--pink) }
+.to-top { display:block; width:max-content; margin:2.3rem auto 0; font-size:1rem }
+@media(max-width:860px) {
+  .wrap { max-width:680px }
+  nav { display:none }
+  main { display:block; padding:1.7rem 0 2.4rem }
+  .hero { padding:1.6rem 0 }
+  .copy { padding:1.2rem; font-size:1rem }
+  section { margin-bottom:1.6rem; box-shadow:4px 4px var(--ink) }
+}
+@media(max-width:540px) {
+  :root { --line:2px solid var(--ink) }
+  .hero { padding:1.45rem 0 1.25rem }
+  .brand { font-size:1.2rem }
+  .mascot { width:46%; margin-right:-1.5% }
+  h1 { font-size:clamp(2.35rem,11.6vw,3.75rem); margin:.34em 0; line-height:.96 }
+  h1 span { display:block }
+  .date { font-size:.805rem }
+  .copy { padding:1rem; line-height:1.55 }
+  section h2 { padding:.72em .76em }
+  main { padding-top:1.4rem }
+}
+@media(max-width:350px) {
+  .mascot { width:42% }
+  .date { font-size:.75rem }
+}
+@media print {
+  header { border-bottom:2px solid }
+  nav,.mascot,.to-top { display:none }
+  main { display:block; padding-top:1rem }
+  section { box-shadow:none; break-inside:avoid }
+}
 </style>
 </head>
-<body>
-<header><div class="wrap">
-<div class="brand"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#ef424a" stroke="currentColor" stroke-width="2"/><path d="M5 4Q16 9 18 21M8 2Q19 9 20 18" stroke="#fff9f1" stroke-width="1.6" stroke-dasharray="3 2" fill="none"/></svg>Cric Shots</div>
-<h1>Privacy policy</h1>
-<p>Published by Manikanta · Updated 27 December 2026</p>
-</div></header>
-<main>
-<section>
-  <h2>Playing Cric Shots</h2>
-  <p>No account is needed. The game stores your best score, level stars, daily progress, sound and haptic preferences in app storage. Android may include this information in your device backup. We do not upload your scores to a game server. To erase local progress, clear the app's storage in Android Settings or uninstall it. Manage backups separately in your Android account.</p>
-</section>
-<section>
-  <h2>Advertising</h2>
-  <p>Cric Shots uses Google AdMob for a home banner and optional rewarded ads. Google's Mobile Ads SDK may collect and share IP addresses (which can indicate approximate location), device and advertising identifiers, app interactions, ad views and diagnostic data for advertising, analytics and fraud prevention. Data is encrypted in transit. Google and its ad partners process and retain data under their own policies. Google may use this information to personalize ads where permitted.</p>
-</section>
-<section>
-  <h2>Privacy choices</h2>
-  <p>Google's consent service checks whether a privacy message is required. To change your decision when available, open Settings in Cric Shots, select Privacy policy, then Ad privacy choices. You can also manage or delete your advertising ID in Android Settings. For information about Google's data use, retention and deletion, visit <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
-</section>
-<section>
-  <h2>Sharing</h2>
-  <p>If you choose to share a score, Android sends the score message to the app you select. That service's privacy policy applies. The game does not read your contacts.</p>
-</section>
-<section>
-  <h2>Questions or requests</h2>
-  <p>Contact Manikanta at <a href="mailto:manikantag250@gmail.com">manikantag250@gmail.com</a> about your information or this policy.</p>
-</section>
+<body id="top">
+<header>
+  <div class="wrap hero">
+    <div>
+      <div class="brand">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="14.5" fill="#f23c46" stroke="#161413" stroke-width="3"/>
+          <path d="M8 5Q20 13 22 28M12 4Q24 12 26 25" fill="none" stroke="#ffdb65" stroke-width="2.3" stroke-dasharray="3 2"/>
+        </svg>
+        Cric Shots
+      </div>
+      <h1>Privacy <span>policy</span></h1>
+      <p class="date">Updated <time datetime="2026-12-27">27 December 2026</time></p>
+    </div>
+    <svg class="mascot" viewBox="0 0 360 254" aria-hidden="true" fill="#161413" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <path id="glint" d="M0-20 Q1-1 18 0 Q1 1 0 20 Q-1 1-18 0 Q-1-1 0-20Z"/>
+    <g id="ear" stroke="#101b3d">
+      <ellipse cx="25" cy="33" rx="22" ry="23" fill="white" stroke-width="3.5"/>
+      <ellipse cx="24" cy="35" rx="16" ry="17" fill="#c7d5ff" stroke="none"/>
+      <ellipse cx="25" cy="35" rx="14" ry="15" fill="#ff8082" stroke-width="2"/>
+      <path fill="#d94f66" stroke="none" d="M12 37 Q16 16 36 29 Q24 25 19 34 Q24 32 28 40 Q20 35 12 37Z"/>
+    </g>
+    <g id="eye">
+      <ellipse rx="13" ry="16" fill="white" stroke="#101b3d" stroke-width="3"/>
+      <ellipse cx="2" cy="2" rx="10" ry="13" fill="#9d5122"/>
+      <ellipse cx="3" rx="8" ry="11" fill="#231829"/>
+      <circle cx="6" cy="-6" r="4" fill="white"/><circle cx="-2" cy="4" r="1.3" fill="white"/>
+    </g>
+  </defs>
+  <path fill="#ffc900" stroke="#161413" stroke-width="5" d="M175 5L196 46 243 17 236 60 304 43 271 92 335 99 282 133 327 175 263 173 277 226 215 203 190 248 157 209 107 241 112 191 46 210 73 161 12 146 70 118 25 78 84 83 71 31 136 61Z"/>
+  <use href="#glint" transform="translate(30 44) scale(1.15)"/>
+  <use href="#glint" transform="translate(325 206) scale(1.35)"/>
+  <use href="#glint" transform="translate(303 226) scale(.58)"/>
+  <use href="#glint" transform="translate(122 19) scale(.6)"/>
+  <path stroke="#161413" stroke-width="5" d="M18 157l52-15m-60 36 50-14m-29 30 24-7"/>
+  <g transform="translate(245 120) rotate(37)" stroke="#161413">
+    <rect x="-9" y="41" width="21" height="101" rx="6" stroke-width="5" fill="#fff9f1"/>
+    <path stroke-width="5" d="M-8 105l20-8m-20 19 20-8m-20 19 20-8m-19 19 18-8"/>
+    <rect x="-25" y="-108" width="66" height="174" rx="10" stroke-width="4"/>
+    <rect x="-32" y="-113" width="66" height="173" rx="10" stroke-width="5" fill="#fff9f1"/>
+    <path fill="#f7c481" stroke="none" d="M19-110H25Q31-110 31-102V49Q31 57 24 57H19Z"/>
+    <path fill="none" stroke-width="3" d="M18-110V57M-22 21L-2 46 9 21"/>
+    <path stroke="#dc9a50" stroke-width="2" d="M-17-61V6M-7-53V-19"/>
+    <path d="M-30-91H18V-63H-30Z"/>
+    <text x="-6" y="-70" text-anchor="middle" font-size="20" font-weight="900" stroke="none" fill="#ff90e8">CS</text>
+  </g>
+  <g transform="translate(44 42) rotate(-8 100 84) scale(1.51)" fill="#101b3d">
+    <use href="#ear"/><use href="#ear" transform="translate(136) scale(-1 1)"/>
+    <path fill="#c7d5ff" stroke="#101b3d" stroke-width="3.5" d="M19 61 C19 30 39 15 66 15 C97 12 115 33 117 60 Q120 66 132 66 L122 75 L131 85 L115 83 L118 96 L107 92 Q94 110 68 111 Q43 111 29 96 L18 100 L20 88 L6 91 L13 79 L3 72 Q14 70 19 61Z"/>
+    <path fill="white" d="M21 62 C21 32 42 17 66 17 C97 14 113 35 115 61 L126 68 L113 70 L119 78 L106 77 Q104 100 73 105 Q42 102 35 82 L27 87 L31 77 L17 79 L24 73 L13 72Z"/>
+    <path fill="#c7d5ff" stroke="#101b3d" stroke-width="3" d="M34 33 Q25 21 39 10 L39 19 Q52-1 76 3 L65 11 C78 5 88 17 98 5 Q101 22 87 25 Q95 30 92 39 L81 34 Q79 44 65 46 Q65 31 44 33"/>
+    <path fill="white" d="M36 32 L36 18 L41 24 Q51 8 65 6 L54 17 C68 10 86 21 95 11 Q92 25 76 23 Q87 27 90 34 L77 29 Q79 38 68 42 Q64 28 36 37Z"/>
+    <use href="#eye" x="54" y="61"/><use href="#eye" x="95" y="61"/>
+    <path d="M38 46 Q49 29 62 44 Q49 39 38 46 M86 43 Q98 30 109 47 Q98 40 86 43"/>
+    <ellipse cx="37" cy="77" rx="7" ry="4" fill="#ffb7ad"/><ellipse cx="111" cy="76" rx="6" ry="4" fill="#ffb7ad"/>
+    <path fill="#561d32" stroke="#101b3d" stroke-width="3" d="M56 83Q74 89 93 82Q88 104 75 104Q63 103 56 83Z"/>
+    <path fill="#ff8082" d="M65 96Q75 88 85 96Q76 109 65 96Z"/>
+    <path fill="white" d="M50 81 Q54 67 75 73 Q96 67 100 80 Q91 93 75 85 Q58 94 50 81Z"/>
+    <path fill="none" stroke="#101b3d" stroke-width="3" d="M51 82 Q61 94 75 85 Q89 92 99 81 M75 85 L75 79"/>
+    <path d="M64 74 Q63 70 74 70 Q88 69 86 74 Q80 81 75 81 Q69 80 64 74Z"/>
+    <path stroke="#6474a6" stroke-width="2" d="M68 73L78 72"/>
+    <path stroke="#101b3d" stroke-width="2" d="M46 80L30 77M46 84L32 88M102 79L116 76M102 83L115 86"/>
+    <circle cx="60" cy="78" r="2"/><circle cx="90" cy="78" r="2"/><circle cx="63" cy="82" r="1.4"/><circle cx="87" cy="82" r="1.4"/>
+  </g>
+</svg>
+  </div>
+</header>
+<main class="wrap">
+  <nav aria-label="Policy sections">
+    <h2>On this page</h2>
+    <a class="game" href="#game">Your game data</a>
+    <a class="ads" href="#ads">Advertising</a>
+    <a class="options" href="#options">Privacy choices</a>
+    <a class="sharing" href="#sharing">Sharing scores</a>
+    <a class="contact" href="#contact">Contact</a>
+  </nav>
+  <article aria-label="Cric Shots privacy policy">
+    <section class="game" id="game">
+      <h2>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 7H3Q3 17 12 17M23 7H29Q29 17 20 17M16 21V26M9 28H23"/><path d="M8 4H24V12C24 24 8 24 8 12Z"/><path fill="#161413" stroke="none" d="M16 6L17.5 9.5L21 10L18.5 12.5L19 16L16 14L13 16L13.5 12.5L11 10L14.5 9.5Z"/></svg>
+        Your game data
+      </h2>
+      <div class="copy">
+        <p><strong>You can play without an account.</strong> Cric Shots saves your best score, level stars, daily progress, sound and haptic settings on your device. We don’t upload your scores to a game server.</p>
+        <p>To erase local progress, clear the game’s storage in Android Settings or uninstall it. Android may include your progress in device backups. You can manage those separately in your Google Account.</p>
+      </div>
+    </section>
+    <section class="ads" id="ads">
+      <h2>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 17L10 27H15L12 17M4 11H12L24 5V23L12 18H4Z"/><path d="M12 11V18M28 11Q31 14 28 17" fill="none"/></svg>
+        Advertising
+      </h2>
+      <div class="copy">
+        <p>Cric Shots uses Google AdMob for a banner on the home screen and optional rewarded ads.</p>
+        <p>Google’s Mobile Ads SDK may collect and share your IP address, device and advertising identifiers, app interactions, ad views and diagnostic data. Your IP address can indicate your approximate location.</p>
+        <p>Google and its ad partners use this information for advertising, analytics and fraud prevention. Google may personalize ads where permitted. Data is encrypted in transit. Google and its partners process and retain it under their own policies.</p>
+      </div>
+    </section>
+    <section class="options" id="options">
+      <h2>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2L28 7V14Q28 24 16 30Q4 24 4 14V7Z"/><path d="M10 15L15 20L22 11" fill="none" stroke-width="3"/></svg>
+        Privacy choices
+      </h2>
+      <div class="copy">
+        <p>Google’s consent service checks whether a privacy message is required. To change your decision when available, open <strong>Settings → Privacy policy → Ad privacy choices</strong> in Cric Shots.</p>
+        <p>You can manage or delete your advertising ID in Android Settings.</p>
+        <p>Learn <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps</a> or read <a href="https://policies.google.com/privacy">Google’s privacy policy</a> for details about retention and deletion.</p>
+      </div>
+    </section>
+    <section class="sharing" id="sharing">
+      <h2>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 16L24 7M8 16L24 25"/><circle cx="8" cy="16" r="4.5"/><circle cx="24" cy="7" r="4.5"/><circle cx="24" cy="25" r="4.5"/></svg>
+        Sharing scores
+      </h2>
+      <div class="copy">
+        <p>When you share a score, Android sends the message to the app you choose. That app’s privacy policy applies. Cric Shots doesn’t read your contacts.</p>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <h2>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2.5" y="6" width="27" height="20" rx="2"/><path d="M4 8L16 17L28 8" fill="none"/></svg>
+        Contact
+      </h2>
+      <div class="copy">
+        <p>For questions or requests about your information, email <strong>Manikanta</strong>, the publisher of Cric Shots.</p>
+        <p><a href="mailto:manikantag250@gmail.com">manikantag250@gmail.com</a></p>
+      </div>
+    </section>
+    <a class="to-top" href="#top">Back to top ↑</a>
+  </article>
 </main>
 </body>
 </html>
